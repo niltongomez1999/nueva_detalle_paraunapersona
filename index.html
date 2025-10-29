@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página especial - un momento importante">
+  <title>Un Momento Especial 💕</title>
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <div class="hearts-background">
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+    </div>
+    
+    <div class="form-wrapper">
+      <div class="header-section">
+        <h1 class="main-title">💕 Un Momento Especial 💕</h1>
+        <p class="subtitle">Comparte este momento conmigo</p>
+      </div>
+
+      <form id="form" aria-label="Formulario especial" autocomplete="off">
+        <div class="input-group">
+          <label for="nombre">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            Tu Nombre
+          </label>
+          <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre aquí..." required autocomplete="off">
+        </div>
+
+        <div class="input-group">
+          <label for="clave">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="11" width="14" height="10" rx="2" ry="2"></rect>
+              <path d="M12 17a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"></path>
+              <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+            </svg>
+            Clave Especial
+          </label>
+          <input 
+            type="password" 
+            id="clave" 
+            name="clave" 
+            placeholder="Ingresa la clave secreta..."
+            required
+            autocomplete="new-password">
+          <small class="hint">Solo tú sabes la respuesta �</small>
+        </div>
+
+        <button type="submit" class="submit-btn">
+          <span>Continuar</span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
